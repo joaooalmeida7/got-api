@@ -1,0 +1,148 @@
+{
+  "info": {
+    "_postman_id": "dd25d400-25e9-4568-87d8-49fbc0fce2a0",
+    "name": "GOT API",
+    "description": "### Welcome to Postman! This is your first collection. \n\nCollections are your starting point for building and testing APIs. You can use this one to:\n\n• Group related requests\n• Test your API in real-world scenarios\n• Document and share your requests\n\nUpdate the name and overview whenever you’re ready to make it yours.\n\n[Learn more about Postman Collections.](https://learning.postman.com/docs/collections/collections-overview/)",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "53435855",
+    "_collection_link": "https://go.postman.co/collection/53435855-dd25d400-25e9-4568-87d8-49fbc0fce2a0?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "GET - Listar todos",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 200\", function () {",
+              "    pm.response.to.have.status(200);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/api/characters",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "characters"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GET - Buscar por ID",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/api/characters/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "characters",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "POST - Criar personagem",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"nome\": \"Daenerys Targaryen\",\r\n  \"casa\": \"Targaryen\",\r\n  \"titulo\": \"Mãe dos Dragões\",\r\n  \"status\": \"vivo\",\r\n  \"habilidades\": [\"liderança\", \"domínio de dragões\", \"estratégia\"]\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/characters",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "characters"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "PUT - Atualizar personagem",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"nome\": \"Daenerys Targaryen\",\r\n  \"casa\": \"Targaryen\",\r\n  \"titulo\": \"Rainha de Westeros\",\r\n  \"status\": \"morto\",\r\n  \"habilidades\": [\"liderança\", \"dragões\", \"conquista\"]\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/characters/13",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "characters",
+            "13"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "DELETE - Excluir personagem",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/api/characters/13",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "characters",
+            "13"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
